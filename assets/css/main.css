@@ -1,0 +1,240 @@
+/* ================================
+   Custom Blog Theme - main.css
+   ================================ */
+
+/* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ================================
+   Header
+   ================================ */
+.site-header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.site-title a {
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111;
+}
+
+.site-description {
+    font-size: 1rem;
+    color: #666;
+}
+
+.main-navigation {
+    margin-top: 10px;
+}
+
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.main-navigation a {
+    text-decoration: none;
+    color: #111;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.main-navigation a:hover {
+    color: #0073aa;
+}
+
+/* ================================
+   Posts List
+   ================================ */
+.posts-list {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.posts-list article {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+}
+
+.posts-list article:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.post-header h2, .entry-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.post-header .post-meta,
+.entry-meta {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.post-content {
+    margin-top: 15px;
+    font-size: 1rem;
+    color: #444;
+}
+
+.post-footer a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.post-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ================================
+   Sidebar
+   ================================ */
+.widget-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.widget {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.widget-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.widget ul {
+    list-style: none;
+}
+
+.widget ul li a {
+    text-decoration: none;
+    color: #0073aa;
+    transition: color 0.3s ease;
+}
+
+.widget ul li a:hover {
+    color: #005177;
+}
+
+/* ================================
+   Footer
+   ================================ */
+.site-footer {
+    background-color: #222;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.site-footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-navigation {
+    margin: 15px 0;
+}
+
+/* ================================
+   Pages & Single Posts
+   ================================ */
+.entry-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.entry-content {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #444;
+}
+
+.entry-footer {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* ================================
+   No Content
+   ================================ */
+.no-content {
+    text-align: center;
+    padding: 50px 20px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* ================================
+   Pagination
+   ================================ */
+.pagination {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.pagination a {
+    margin: 0 5px;
+    padding: 8px 12px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #0073aa;
+}
+
+.pagination a:hover {
+    background-color: #0073aa;
+    color: #fff;
+}
+
+/* ================================
+   Responsive
+   ================================ */
+@media (max-width: 992px) {
+    .posts-list {
+        grid-template-columns: 1fr;
+    }
+
+    .main-navigation ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
